@@ -17,3 +17,5 @@ cargo run
 ## Nota
 
 Questo repository è pensato **solo per l'apprendimento personale**. Sentiti libero di esplorare il codice, modificarlo o usarlo come spunto per i tuoi esercizi con Rust!
+
+Il progetto é stato fatto con le sole conoscenze del capitolo 1 e 2 (+ if else) del libro "The book" Di rust.
