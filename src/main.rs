@@ -96,6 +96,9 @@ fn main() {
             break;
         }
     }
+    
+    let mut pausa = String::new();
+    let _ = io::stdin().read_line(&mut pausa);
 }
 
 
